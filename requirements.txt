@@ -1,0 +1,8 @@
+streamlit
+groq
+transformers
+torch
+pillow
+python-dotenv
+
+
